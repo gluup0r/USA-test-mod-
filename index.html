@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Are You American? USA Language Test</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>American Vocabulary Test</h1>
+    <p>Переклади слово і дізнайся, наскільки ти американець!</p>
+</div>
+
+<div class="container">
+
+    <div id="card" class="card">
+        Tap to Check
+    </div>
+
+    <div class="progress">
+        Step <span id="step">1</span> of <span id="total">10</span>
+    </div>
+
+    <input type="text" id="answer" placeholder="Enter translation...">
+
+    <div class="stats">
+        <span class="correct">Correct: <span id="correct">0</span></span>
+        <span class="wrong">Wrong: <span id="wrong">0</span></span>
+    </div>
+</div>
+
+<div class="settings">
+    <label for="difficulty">Рівень складності:</label>
+    <select id="difficulty">
+        <option value="easy">Freedom Beginner</option>
+        <option value="medium">Visa Candidate</option>
+        <option value="hard">American President</option>
+    </select>
+    <button id="start">Почати</button>
+</div>
+
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <h2>Your American Level</h2>
+        <p id="level"></p>
+        <button id="closeModal">OK</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
